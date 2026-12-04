@@ -114,7 +114,7 @@ a:hover {
   animation: fadeSlideUp 1.5s ease-out 0.8s both;
 }
 @media (prefers-reduced-motion: reduce) {
-  #welcome, .greeting, .fade-in-late {
+  #welcome, .greeting, .fade-in-late, .pop {
     animation: none;
   }
 }

@@ -42,8 +42,14 @@
       <p class="greeting" id="first"> Hi there! </p>
       <p class="greeting"> My name is Alena, and this is my personal website.</p>
       <p>I built it using the skills I learned in my Web Page Development class.
+        
       <div class="card p-4 mt-5">
-      <p id="subscribe" class="fade-in-late"><b>Update:</b>I am starting a newsletter to document my journey toward becoming a software developer. Subscribe to follow along.</p>
+      <p id="subscribe" class="fade-in-late">
+        <svg id="envelope" class="me-1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000 width="22" height="22" aria-hidden="true">
+        <rect class="envelope-outline" x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="cornflowerblue" stroke-width="2"/>
+        <path class="envelope-outline" d="M 2 6 L 12 13 L 22 6" fill="none" stroke-color="cornflowerblue" stroke-width="2"/>
+        </svg>
+        <b>Update:</b>I am starting a newsletter to document my journey toward becoming a software developer. Subscribe to follow along.</p>
       <form id="subscribe-form" class="fade-in-late" action="subscriber.html" method="get">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" pattern="[A-Za-z][A-Za-z'\- ]+" title="Use letters, apostrophes, hyphens, or spaces. At least two characters."><br>
@@ -53,7 +59,8 @@
       </form>
       <div id="thank-you" class="alert alert-success d-none">Thank you for subscribing!</div>
       </div>
-        <p class="fade-in-late mt-4"> Please check out all of the pages to learn more about me.</p>
+        
+      <p class="fade-in-late mt-4"> Please check out all of the pages to learn more about me.</p>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>

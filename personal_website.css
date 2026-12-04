@@ -16,14 +16,14 @@ h2 {
 h1, h2 {
   text-align: center;
 }
-nav ul {
+/* nav ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   margin: 0;
   padding: 0;
-}
+} */
 a:hover {
   color: blue
 }
@@ -71,10 +71,10 @@ a:hover {
   border: 3px solid black;
   padding: 1rem;
 }
-#navigation {
+/* #navigation {
   font-size: 90%;
   gap: 30px;
-}
+} */
 #welcome-message {
   font-weight: 600;
 }

@@ -1,4 +1,6 @@
 var savedTheme = localStorage.getItem("theme");
+var currentYear = new Date().getFullYear();
+$("#year").text(currentYear);
 if (savedTheme === "dark") {
   $("html").attr("data-bs-theme", "dark");
   $("#dark-mode-toggle").text("☀️");

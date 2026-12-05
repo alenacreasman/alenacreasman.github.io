@@ -1,5 +1,4 @@
 body {
-  font-family: Georgia, 'Times New Roman', Times, serif;
   font-size: 18px;
 }
 p {
@@ -7,10 +6,10 @@ p {
   line-height: 1.5rem;
 }
 h1 {
-  font-weight: 300;
+  font-weight: 400;
 }
 h2 {
-  font-weight: 250;
+  font-weight: 350;
 }
 h1, h2 {
   text-align: center;

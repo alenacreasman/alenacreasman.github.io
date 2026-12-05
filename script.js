@@ -1,3 +1,9 @@
+var savedTheme = localStorage.getItem("theme");
+if (savedTheme === "dark") {
+  $("html").attr("data-bs-theme", "dark");
+  $("#dark-mode-toggle").text("☀️");
+  $("#dark-mode-toggle").attr("aria-label", "Switch to light mode");
+}
 $("#subscribe-form").on("submit", function(event) {
   event.preventDefault();
   $("#subscribe-form").addClass("d-none");
@@ -12,10 +18,12 @@ $("#dark-mode-toggle").on("click", function() {
     $("html").attr("data-bs-theme", "light");
     $("#dark-mode-toggle").text("🌙");
     $("#dark-mode-toggle").attr("aria-label", "Switch to dark mode");
+    localStorage.setItem("theme", "light");
   }
   else {
     $("html").attr("data-bs-theme", "dark");
     $("#dark-mode-toggle").text("☀️");
     $("#dark-mode-toggle").attr("aria-label", "Switch to light mode");
+    localStorage.setItem("theme", "dark");
   }
 });

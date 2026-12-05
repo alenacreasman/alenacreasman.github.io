@@ -15,6 +15,11 @@ h2 {
 h1, h2 {
   text-align: center;
 }
+.site-card {
+  border: 3px solid gray;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
 
 .greeting {
   font-weight: 600;
@@ -27,8 +32,6 @@ h1, h2 {
   grid-template-columns: 1fr 1fr;
 }
 .education-card {
-  border: 3px solid var(--bs-border-color);
-  border-radius: 1rem;
   margin: 1rem;
 }
 .dates {
@@ -43,8 +46,6 @@ h1, h2 {
   margin: 0 1rem 1rem 0;
 }
 .project {
-  border: 3px solid var(--bs-border-color);
-  padding: 2rem;
   text-align: center;
   margin-bottom: 2rem;
 }
@@ -52,10 +53,6 @@ h1, h2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
-}
-.details {
-  border: 3px solid var(--bs-border-color);
-  padding: 1rem;
 }
 
 #welcome-message {

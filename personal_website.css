@@ -36,6 +36,7 @@ h1, h2 {
 }
 .dates {
   text-align: center;
+  font-weight: bold;
 }
 .about {
   display: flow-root;

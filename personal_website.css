@@ -24,9 +24,6 @@ h1, h2 {
 .greeting {
   font-weight: 600;
 }
-.explanation {
-  font-style: oblique;
-}
 .education {
   display: grid;
   grid-template-columns: 1fr 1fr;
